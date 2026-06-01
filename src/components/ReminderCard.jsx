@@ -5,7 +5,7 @@ const ReminderCard = ({isUpcoming=false}) => {
     <div className='shadow rounded-3xl p-6 max-w-xl bg-amber-100'>
         <span className='text-xs px-4 py-1 rounded-md bg-orange-500'>Pending</span>
         <div className='flex flex-col sm:flex-row sm:justify-between sm:items-center mb-4 sm:mb-2 gap-x-4'>
-            <h2 className='text-3xl font-medium'>Reminder Title</h2>
+            <h2 className='text-3xl font-medium'>Title</h2>
             <div>
                 <button  className='bg-blue-50 hover:bg-blue-300 py-0.5 px-2 rounded'>✏️</button>
                 <button className='bg-red-100 hover:bg-red-300 py-0.5 px-2 rounded'>🗑️</button>
